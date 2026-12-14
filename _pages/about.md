@@ -21,8 +21,6 @@ permalink: /about/
   <h5><i>The Feinstein Institutes for Medical Research, NY</i></h5> 
   <h5><i>Donald and Barbara Zucker School of Medicine at Hofstra / Northwell, NY</i></h5> 
 
-  <h5><i>Attending, Comprehensive Epilepsy Center</i></h5>
-  <h5><i>North Shore University Hospital, NY</i></h5>
 
   {% if member.email %}<a href="mailto:{{ member.email }}" target="_blank"><i class="fa fa-envelope-square fa-3x"></i></a> {% endif %}
   {% if member.scholar %} <a href="{{ member.scholar }}" target="_blank"><i class="ai ai-google-scholar-square ai-3x"></i></a> {% endif %}

@@ -15,6 +15,8 @@ Since completion of the fellowship I am co-directing the [Human Brain Mapping La
 
 <a href="/clinical_trials/" style="color: red; font-weight: bold; font-size: 1.2em;">Recruitment open for clinical trial: Low-Intensity Ultrasonic Brain Stimulation for Investigational Treatment of Refractory Fibromyalgia</a>
 
+<a href="/opportunities/" style="color: #ff7a6b; font-weight: bold; font-size: 1.2em;">Recruitment open for the Elmezzi PhD program at the Feinstein Institutes. Apply until 1. Feb. 2027</a>
+
 <div class="container">
 <div class="row">
 <center>

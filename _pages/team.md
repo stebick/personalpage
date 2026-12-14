@@ -7,16 +7,6 @@ permalink: /team/
 
 ### Team
 
-<div class="alert" role="alert" style="border:2px solid red; background-color: transparent; color: white;">
-  <h4 class="alert-heading" style="color: red;">Now hiring (updated May 12th): Postdoc</h4>
-  <p>We are looking for a Postdoctoral Researcher.</p>
-  <ul>
-    <li>Postdoc role: NIH-funded project studying thalamo-cortical processes underlying multimodal auditory processing.</li>
-  </ul>
-  <p>Positions remain available while this announcement is active.</p>
-  <p><strong>Interested candidates should reach out via email with a CV.</strong></p>
-</div>
-
 <!-- **We are looking for new team members** [see vacancies](https://hbmlab-nyc.com//vacancies)! -->
 
 ### PI
@@ -113,3 +103,7 @@ permalink: /team/
 - Sam Neymotin, PhD, Nathan Kline Institute
 - Redmond O'Connell, PhD, Trinity College Dublin
 - Simon Kelly, PhD, University College Dublin
+- Fred Lado, MD PhD, Northwell Health
+- Max Nentwich, Medical University Vienna
+- Karl-Heinz Nenning, Medical University Vienna
+- Lucas Parra, PhD, The City College of NY
